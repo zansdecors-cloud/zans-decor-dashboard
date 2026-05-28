@@ -1,0 +1,6 @@
+{
+  "name": "Zans Decor",
+  "description": "Premium Curtain Company Profile & Full-Stack Business Management System with SaaS analytics, AI curtain previews, and calculators for Zans Decor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

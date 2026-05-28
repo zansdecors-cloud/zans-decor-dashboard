@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;650&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbars across premium pages */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E1D5;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C4A029;
+}
+
+/* 
+ * =========================================================================
+ * ELITE LUXURY LIGHT THEME OVERRIDES FOR ZANS DECOR (WHITE & GOLD AESTHETIC)
+ * =========================================================================
+ */
+
+:root {
+  color-scheme: light;
+}
+
+/* Body and root wrappers styles override */
+#app-root-wrapper, 
+#customer-landing, 
+body {
+  background-color: #FAF9F5 !important; /* Elegant Warm White / Alabaster Pearl */
+  color: #1A1A17 !important;            /* High Contrast Deep Charcoal */
+}
+
+/* Base text elements styling */
+p, span, div, li, label, strong {
+  text-shadow: none !important;
+}
+
+/* Override dark panels / cards backgrounds to refined pure white & gold-veined boards */
+.bg-\[\#111111\], 
+.bg-\[\#0A0A0A\], 
+.bg-\[\#0a0a09\], 
+.bg-\[\#0a0a0a\], 
+.bg-black,
+.bg-\[\#050505\],
+.bg-neutral-900,
+.bg-neutral-900\/40,
+.bg-neutral-950 {
+  background-color: #FFFFFF !important;
+}
+
+/* Custom cards border elements */
+.border-white\/5, 
+.border-white\/10, 
+.border-neutral-800, 
+.border-neutral-850,
+.border-neutral-900,
+.border-dashed {
+  border-color: rgba(212, 175, 55, 0.18) !important;
+}
+
+/* Refined typography colors to match the ivory / black luxury theme */
+.text-white, 
+.text-\[\#F5F5F5\], 
+.text-white\/90, 
+.text-neutral-100, 
+.text-neutral-200, 
+.text-neutral-300 {
+  color: #11110F !important;
+}
+
+.text-neutral-400, 
+.text-white\/60, 
+.text-neutral-500 {
+  color: #5C584F !important; /* Warm Charcoal Gray */
+}
+
+.text-white\/50, 
+.text-white\/30, 
+.text-neutral-600 {
+  color: #7C776D !important; /* Soft Muted Sage Charcoal */
+}
+
+/* Make font serifs and titles stand out in deep velvet black */
+h1, h2, h3, h4, h5, h6, 
+.font-serif, 
+.font-display {
+  color: #0E0E0C !important;
+}
+
+/* Luxury accent highlights */
+.text-\[\#D4AF37\] {
+  color: #B5901F !important; /* Slightly darker gold for high legibility against white background */
+}
+
+/* Input Fields & Selection styling adjustment */
+input, 
+textarea, 
+select {
+  background-color: #FFFFFF !important;
+  color: #11110F !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+}
+input:focus, 
+textarea:focus, 
+select:focus {
+  border-color: #B5901F !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(181, 144, 31, 0.1) !important;
+}
+
+/* Placeholders adjustment */
+input::placeholder, 
+textarea::placeholder {
+  color: #A39E94 !important;
+}
+
+/* Header and sticky bars layout */
+header {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+header span.text-white\/50 {
+  color: #8E8A7D !important;
+}
+
+header button:not(.bg-\[\#D4AF37\]) {
+  color: #1A1A17 !important;
+  border-color: rgba(212, 175, 55, 0.25) !important;
+  background-color: #FFFFFF !important;
+}
+header button:not(.bg-\[\#D4AF37\]):hover {
+  background-color: #FAF4E2 !important;
+  border-color: #B5901F !important;
+}
+
+/* Sidebar structure details */
+aside {
+  background-color: #FAF9F4 !important;
+  border-right: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+aside button {
+  color: #5C584F !important;
+}
+aside button:hover {
+  background-color: rgba(212, 175, 55, 0.05) !important;
+  color: #B5901F !important;
+}
+aside button .text-neutral-400 {
+  color: #8E8A7D !important;
+}
+
+/* Active navigation indicators */
+.bg-\[\#D4AF37\]\/10 {
+  background-color: #F8F2DC !important;
+  color: #9C7E23 !important;
+}
+
+/* Active gold elements must maintain golden colors */
+.bg-\[\#D4AF37\] {
+  background-color: #D4AF37 !important;
+  color: #000000 !important;
+}
+.bg-\[\#D4AF37\]:hover {
+  background-color: #C4A029 !important;
+}
+
+.bg-[#D4AF37] {
+  background-color: #D4AF37 !important;
+  color: #111111 !important;
+}
+
+/* Radial Gradients (Hero sections, design labs) */
+.bg-\[radial-gradient\(ellipse_at_top\__var\(--tw-gradient-stops\)\)\] {
+  background: radial-gradient(ellipse at top, rgba(212, 175, 55, 0.12) 0%, rgba(250, 249, 245, 1) 100%) !important;
+}
+
+/* Table formats adjustment */
+table {
+  background-color: #FFFFFF !important;
+}
+thead tr, 
+tr.bg-neutral-900,
+tr.bg-black {
+  background-color: #F5F3EB !important;
+}
+th {
+  background-color: #F5F3EB !important;
+  color: #4A463E !important;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.2) !important;
+}
+td {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1) !important;
+}
+tr:hover {
+  background-color: #FAF9F3 !important;
+}
+
+/* Modals overlays background to clean semi-transparent white/gray blur */
+.fixed.inset-0.z-50.bg-black\/85,
+.fixed.inset-0.z-50.bg-black\/90,
+.fixed.inset-0.bg-black\/85,
+.fixed.inset-0.bg-black\/90 {
+  background-color: rgba(26, 25, 22, 0.4) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* Modals structures */
+.fixed .bg-\[\#0A0A0A\],
+.fixed .bg-\[\#050505\],
+.fixed .bg-\[\#111111\] {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(212, 175, 55, 0.35) !important;
+  box-shadow: 0 10px 40px rgba(181, 144, 31, 0.1) !important;
+}
+
+/* Badges indicators for online systems */
+.bg-emerald-950\/20, .bg-\[\#0f3c1f\]\/40 {
+  background-color: #E2F5E9 !important;
+  color: #11733A !important;
+  border-color: rgba(17, 115, 58, 0.2) !important;
+}
+.text-emerald-400 {
+  color: #11733A !important;
+}
+.bg-red-950\/20 {
+  background-color: #FDF2F2 !important;
+  color: #AD1919 !important;
+  border-color: rgba(173, 25, 25, 0.2) !important;
+}
+.text-red-400 {
+  color: #AD1919 !important;
+}
+
+/* Utility layout cards */
+.bg-neutral-900\/40 {
+  background-color: #FFFFFF !important;
+  border: 1px solid rgba(212, 175, 55, 0.15) !important;
+}
+
+/* Scroll list bars and inner previews */
+.bg-black\/20, .bg-black\/40 {
+  background-color: #FAF9F5 !important;
+  border: 1px solid rgba(212, 175, 55, 0.1) !important;
+}
+
+/* Footer layout */
+footer {
+  background-color: #F5F3EC !important;
+  color: #6E695D !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.15) !important;
+}
+footer span.text-white\/30 {
+  color: #8E897F !important;
+}
+
+/* Testimonial & Showcase blocks */
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, #FFFFFF, #FCFAF6) !important;
+}
+
+/* Active code outputs (D3 charts and recharts text labels) */
+.recharts-text {
+  fill: #333333 !important;
+}
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(212, 175, 55, 0.15) !important;
+}
+
+/* Custom prompt improve badges */
+.bg-[#D4AF37]/10 {
+  background-color: #FAF4E2 !important;
+  color: #A07A18 !important;
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+.bg-[#D4AF37]/15 {
+  background-color: #FAF3DE !important;
+  color: #A07A18 !important;
+}
